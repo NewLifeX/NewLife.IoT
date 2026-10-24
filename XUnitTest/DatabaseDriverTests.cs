@@ -70,7 +70,8 @@ public class DatabaseDriverTests
         var dbFile = Path.GetTempFileName();
         try
         {
-            var connStr = $"Data Source={dbFile}";
+            // 关闭连接池，避免 SQLite 连接句柄一直占用临时文件，导致 Windows 上无法删除
+            var connStr = $"Data Source={dbFile};Pooling=False";
             var connName = connStr.GetBytes().Crc().GetBytes().ToHex();
             if (!DAL.ConnStrs.ContainsKey(connName))
                 DAL.AddConnStr(connName, connStr, null, "SQLite");
@@ -112,7 +113,7 @@ public class DatabaseDriverTests
         var dbFile = Path.GetTempFileName();
         try
         {
-            var connStr = $"Data Source={dbFile}";
+            var connStr = $"Data Source={dbFile};Pooling=False";
             var connName = connStr.GetBytes().Crc().GetBytes().ToHex();
             if (!DAL.ConnStrs.ContainsKey(connName))
                 DAL.AddConnStr(connName, connStr, null, "SQLite");
@@ -160,7 +161,7 @@ public class DatabaseDriverTests
         var dbFile = Path.GetTempFileName();
         try
         {
-            var connStr = $"Data Source={dbFile}";
+            var connStr = $"Data Source={dbFile};Pooling=False";
             var connName = connStr.GetBytes().Crc().GetBytes().ToHex();
             if (!DAL.ConnStrs.ContainsKey(connName))
                 DAL.AddConnStr(connName, connStr, null, "SQLite");
