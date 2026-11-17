@@ -9,7 +9,7 @@
 ![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/newlife.iot?label=dev%20nuget&logo=nuget)
 [![test](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/test.yml)
 [![NativeAOT](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/aot.yml/badge.svg?branch=master)](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/aot.yml)
-![TFM](https://img.shields.io/badge/TFM-8%20%28net45%20%E2%86%92%20net10.0%29-512BD4?logo=dotnet)
+![TFM](https://img.shields.io/badge/TFM-9%20%28net45%20%E2%86%92%20net11.0%29-512BD4?logo=dotnet)
 ![locales](https://img.shields.io/badge/locales-31-2ea44f?logo=dotnet)
 [![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android%20%7C%20iOS-blue)](https://github.com/NewLifeX/NewLife.IoT/blob/master/Doc/架构设计.md#14-平台与指令集支持矩阵)
 [![arch](https://img.shields.io/badge/arch-x64%20%7C%20x86%20%7C%20arm64%20%7C%20arm%20%7C%20loongarch64%20%7C%20riscv64%20%7C%20s390x-orange)](https://github.com/NewLifeX/NewLife.IoT/blob/master/Doc/架构设计.md#14-平台与指令集支持矩阵)
@@ -33,7 +33,7 @@
 |--------|-------|------|
 | [GitHub](https://github.com/NewLifeX/NewLife.IoT) | [NewLife.IoT](https://www.nuget.org/packages/NewLife.IoT) | [Requirements](https://github.com/NewLifeX/NewLife.IoT/blob/master/Doc/需求文档.md) · [Features](https://github.com/NewLifeX/NewLife.IoT/blob/master/Doc/功能清单.md) · [Architecture](https://github.com/NewLifeX/NewLife.IoT/blob/master/Doc/架构设计.md) |
 
-**Runtime**: 31-language localization (aligned with NewLife.Core) · instance-prefixed logging · NativeAOT verified (20 scenarios, Windows/Linux/macOS) · 8 target frameworks (net45 → net10.0).
+**Runtime**: 31-language localization (aligned with NewLife.Core) · instance-prefixed logging · NativeAOT verified (20 scenarios, Windows/Linux/macOS) · 9 target frameworks (net45 → net11.0).
 
 ---
 

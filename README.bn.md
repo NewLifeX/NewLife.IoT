@@ -7,7 +7,7 @@
 ![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/newlife.iot?label=dev%20nuget&logo=nuget)
 [![test](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/test.yml)
 [![NativeAOT](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/aot.yml/badge.svg?branch=master)](https://github.com/NewLifeX/NewLife.IoT/actions/workflows/aot.yml)
-![TFM](https://img.shields.io/badge/TFM-8%20%28net45%20%E2%86%92%20net10.0%29-512BD4?logo=dotnet)
+![TFM](https://img.shields.io/badge/TFM-9%20%28net45%20%E2%86%92%20net11.0%29-512BD4?logo=dotnet)
 ![locales](https://img.shields.io/badge/locales-31-2ea44f?logo=dotnet)
 [![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android%20%7C%20iOS-blue)](Doc/架构设计.md#14-平台与指令集支持矩阵)
 [![arch](https://img.shields.io/badge/arch-x64%20%7C%20x86%20%7C%20arm64%20%7C%20arm%20%7C%20loongarch64%20%7C%20riscv64%20%7C%20s390x-orange)](Doc/架构设计.md#14-平台与指令集支持矩阵)
@@ -31,7 +31,7 @@
 |--------|-------|------|
 | [GitHub](https://github.com/NewLifeX/NewLife.IoT) | [NewLife.IoT](https://www.nuget.org/packages/NewLife.IoT) | [প্রয়োজনীয়তা](Doc/需求文档.md) · [বৈশিষ্ট্য](Doc/功能清单.md) · [স্থাপত্য](Doc/架构设计.md) |
 
-**রানটাইম সক্ষমতা**: 31টি ভাষায় স্থানীয়করণ (NewLife.Core শব্দভাণ্ডারের সাথে সমন্বিত) · ইনস্ট্যান্স-প্রিফিক্স লগিং · NativeAOT যাচাইকৃত (20টি দৃশ্যপট, Windows/Linux/macOS) · 8টি লক্ষ্য ফ্রেমওয়ার্ক (net45 → net10.0)।
+**রানটাইম সক্ষমতা**: 31টি ভাষায় স্থানীয়করণ (NewLife.Core শব্দভাণ্ডারের সাথে সমন্বিত) · ইনস্ট্যান্স-প্রিফিক্স লগিং · NativeAOT যাচাইকৃত (20টি দৃশ্যপট, Windows/Linux/macOS) · 9টি লক্ষ্য ফ্রেমওয়ার্ক (net45 → net11.0)।
 
 ---
 

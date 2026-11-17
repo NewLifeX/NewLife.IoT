@@ -21,7 +21,9 @@ jobs:
     - name: Setup dotNET
       uses: actions/setup-dotnet@v6
       with:
-        dotnet-version: 10.x
+        dotnet-version: |
+          10.x
+          11.x
     - name: Get Version
       # tag 发布时以 tag 为准，仅取其日期后缀，让各包保留自己的主次版本；手工触发退回当天日期
       run: |
