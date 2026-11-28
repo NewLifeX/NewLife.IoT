@@ -54,19 +54,28 @@ NewLife ইকোসিস্টেম নির্ভরতার ভিত্�
 | [NewLife.MQTT](https://github.com/NewLifeX/NewLife.MQTT) | MQTT ক্লায়েন্ট ও সার্ভার, ক্লায়েন্ট Alibaba Cloud IoT সমর্থন করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.MQTT?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.MQTT) |
 | [NewLife.NovaDb](https://github.com/NewLifeX/NewLife.NovaDb) | C# হাইব্রিড ডেটাবেস: এমবেডেড/নেটওয়ার্ক দ্বৈত মোড, রিলেশনাল, টাইম-সিরিজ, মেসেজ কিউ ও KV একসাথে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.NovaDb?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.NovaDb) |
 | [NewLife.MySql](https://github.com/NewLifeX/NewLife.MySql) | MySql ড্রাইভার ও ডেটা অ্যাক্সেস সহায়ক স্তর, NewLife ডেটা স্ট্যাকের উপর ভিত্তি করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.MySql?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.MySql) |
-| **Web, AI ও ডিস্ট্রিবিউটেড** | | |
+| [NewLife.TDengine](https://github.com/NewLifeX/NewLife.TDengine) | সম্পূর্ণ ম্যানেজড TDengine ADO.NET ড্রাইভার, REST, WebSocket ও নেটিভ RPC ট্রান্সপোর্টসহ, কোনো নেটিভ নির্ভরতা ছাড়াই। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.TDengine?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.TDengine) |
+| [NewLife.Presto](https://github.com/NewLifeX/NewLife.Presto) | খাঁটি C# Presto/Trino ADO.NET ড্রাইভার, কোনো থার্ড-পার্টি নির্ভরতা ছাড়াই এবং XCode ORM ইন্টিগ্রেশনসহ। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Presto?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Presto) |
+| **Web ও বিতরণকৃত** | | |
 | [NewLife.Cube](https://github.com/NewLifeX/NewLife.Cube) | কিউব দ্রুত উন্নয়ন প্ল্যাটফর্ম: ব্যবহারকারী অনুমতি, SSO, OAuth সার্ভার ও CRUD স্ক্যাফোল্ডিং। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Cube?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Cube) |
+| [NewLife.Cube.React](https://github.com/NewLifeX/NewLife.Cube.React) | Cube-এর জন্য ডিকাপলড ফ্রন্টএন্ড নমুনা: WebAPI ব্যাকএন্ড, Swagger এবং React/Vue/Blazor ক্লায়েন্ট। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Cube.React?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Cube.React) |
 | [Stardust](https://github.com/NewLifeX/Stardust) | স্টারডাস্ট বিতরণকৃত সেবা প্ল্যাটফর্ম: নোড ম্যানেজমেন্ট, APM, কনফিগ সেন্টার, রেজিস্ট্রি সেন্টার ও রিলিজ সেন্টার। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Stardust?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Stardust) |
 | [AntJob](https://github.com/NewLifeX/AntJob) | অ্যান্ট শিডিউলিং: বিতরণকৃত কাজ ও রিয়েল-টাইম ডেটা প্ল্যাটফর্ম, শার্ডিং, রিট্রাই ও ব্যাকফিল পুনর্গণনা সমর্থন করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.AntJob?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.AntJob) |
+| **AI ও ভিশন** | | |
 | [NewLife.AI](https://github.com/NewLifeX/NewLife.AI) | 46টি বড় মডেল সেবা প্রদানকারীকে একীভূতভাবে সংযুক্ত করে, সাথে রেডি-টু-ইউজ ChatAI Web চ্যাট অ্যাপ্লিকেশন। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.AI?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.AI) |
+| [NewLife.Imaging](https://github.com/NewLifeX/NewLife.Imaging) | সম্পূর্ণ ম্যানেজড ইমেজিং ভিত্তি: পিক্সেল মডেল, কোডেক কন্ট্রাক্ট, ড্রয়িং ও মেটাডেটা, কোনো নেটিভ নির্ভরতা ছাড়াই। | — |
+| [NewLife.Vision](https://github.com/NewLifeX/NewLife.Vision) | ভিশন অ্যালগরিদম: OCR, বারকোড, অবজেক্ট ডিটেকশন ও ফেস রিকগনিশন, NewLife.Imaging-এর উপর নির্মিত। | — |
+| [NewLife.ML](https://github.com/NewLifeX/NewLife.ML) | .NET-এর জন্য টেবুলার মেশিন লার্নিং: ডেটাবেস টেবিল ও Excel শিটকে ডিপ্লয়যোগ্য প্রেডিকশন ও ক্লাসিফিকেশন মডেলে রূপান্তর করুন। | — |
 | **শিল্প ও IoT** | | |
 | [NewLife.IoT](https://github.com/NewLifeX/NewLife.IoT) | IoT স্ট্যান্ডার্ড লাইব্রেরি, IoT যোগাযোগ প্রোটোকল চুক্তি ও ডিভাইস বিমূর্ততা সংজ্ঞায়িত করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.IoT?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.IoT) |
 | [NewLife.Modbus](https://github.com/NewLifeX/NewLife.Modbus) | Modbus TCP/RTU/ASCII, NewLife.IoT-এর উপর ভিত্তি করে বাস্তবায়িত। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Modbus?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Modbus) |
 | [NewLife.Siemens](https://github.com/NewLifeX/NewLife.Siemens) | সিমেন্স PLC প্রোটোকল, NewLife.IoT-এর উপর ভিত্তি করে বাস্তবায়িত। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Siemens?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Siemens) |
 | [NewLife.Omron](https://github.com/NewLifeX/NewLife.Omron) | ওমরন PLC প্রোটোকল, NewLife.IoT-এর উপর ভিত্তি করে বাস্তবায়িত। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Omron?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Omron) |
 | [NewLife.Melsec](https://github.com/NewLifeX/NewLife.Melsec) | মিতসুবিশি Melsec PLC প্রোটোকল, NewLife.IoT-এর উপর ভিত্তি করে বাস্তবায়িত। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Melsec?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Melsec) |
+| [NewLife.Schneider](https://github.com/NewLifeX/NewLife.Schneider) | Modbus TCP-ভিত্তিক Schneider PLC যোগাযোগ ড্রাইভার। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Schneider?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Schneider) |
 | [NewLife.OPC](https://github.com/NewLifeX/NewLife.OPC) | OPC ক্লায়েন্ট, শিল্প ডেটা সংগ্রহে ব্যবহৃত। | — |
 | [NewLife.BACnet](https://github.com/NewLifeX/NewLife.BACnet) | BACnet বিল্ডিং অটোমেশন প্রোটোকল স্ট্যাক। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.BACnet?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.BACnet) |
+| [NewLife.LoRa](https://github.com/NewLifeX/NewLife.LoRa) | দীর্ঘ-পরিসরের IoT সংযোগের জন্য অতি-কম-শক্তির LoRaWAN প্রোটোকল। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.LoRa?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.LoRa) |
 | [ZeroIoT](https://github.com/NewLifeX/ZeroIoT) | ওপেন সোর্স হালকা IoT প্ল্যাটফর্ম, গেটওয়ে ও ডিভাইস ম্যানেজমেন্ট সহ। | — |
 | **যানবাহন নেটওয়ার্কিং** | | |
 | [NewLife.JT808](https://github.com/NewLifeX/NewLife.JT808) | JT/T 808 যানবাহন অবস্থান প্রোটোকল: 70+ মেসেজ বডি, 2011/2013/2019 তিনটি সংস্করণ কভার করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.JT808?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.JT808) |
@@ -78,18 +87,20 @@ NewLife ইকোসিস্টেম নির্ভরতার ভিত্�
 | [NewLife.Video](https://github.com/NewLifeX/NewLife.Video) | ভিডিও কোডেক, কন্টেইনার ফরম্যাট, ফ্রেম প্রসেসিং ও স্ট্রিমিং মিডিয়া। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Video?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Video) |
 | [NewLife.Map](https://github.com/NewLifeX/NewLife.Map) | বাইডু/আমাপ/টেনসেন্ট/তিয়ানদিতু একীভূত ইন্টারফেস, জিওকোডিং ও স্থানাঙ্ক রূপান্তর সমর্থন করে। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Map?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Map) |
 | [NewLife.IP](https://github.com/NewLifeX/NewLife.IP) | IPv4 অবস্থান: অফলাইন ইন-মেমরি ম্যাপিং লাইব্রেরি + অনলাইন API দ্বৈত উৎস। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.IP?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.IP) |
+| [NewLife.Holiday](https://github.com/NewLifeX/NewLife.Holiday) | চীনা ছুটির দিন ও সমন্বিত কর্মদিবস শনাক্তকরণ লাইব্রেরি, বার্ষিক তথ্য ও চন্দ্র-পঞ্জিকার উৎসব সমর্থনসহ, সম্পূর্ণ অফলাইন। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.Holiday?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.Holiday) |
 | **টুল ও পণ্য** | | |
 | [CrazyCoder](https://github.com/NewLifeX/XCoder) | কোডমাস্টার টুল: নেটওয়ার্ক, সিরিয়াল পোর্ট, এনক্রিপশন/ডিক্রিপশন, রেজেক্স, Modbus ও MQTT। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.XCoder?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.XCoder) |
+| [NewLife.UnitTest](https://github.com/NewLifeX/NewLife.UnitTest) | ইউনিট টেস্ট এক্সটেনশন: টেস্ট বেস ক্লাস, ডেটা-চালিত টেস্ট ও ডিপেন্ডেন্সি ইনজেকশন সহায়তা। | [![NuGet](https://img.shields.io/nuget/dt/NewLife.UnitTest?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/NewLife.UnitTest) |
 | [GitCandy](https://github.com/NewLifeX/GitCandy) | স্ব-হোস্টেড Git সোর্স কোড ম্যানেজমেন্ট সিস্টেম। | — |
 | [LuckyClover](https://github.com/NewLifeX/LuckyClover) | পুরোনো হোস্ট থেকে চালু হলে স্বয়ংক্রিয়ভাবে উপযুক্ত .NET রানটাইম ইনস্টল করে। | — |
 
-> ব্যাজগুলি প্রতিটি প্রজেক্টের প্রধান প্যাকেজ দেখায়; থিম প্যাকেজ, এক্সটেনশন প্যাকেজ ও স্যাটেলাইট প্যাকেজ সংশ্লিষ্ট NuGet পৃষ্ঠায় দেখুন। তালিকায় না থাকা 30টিরও বেশি প্যাকেজ (FTP, LoRa, Office এক্সটেনশন, বিভিন্ন প্রোটোকল ড্রাইভার ইত্যাদি) দেখুন [NewLifeX সংগঠন](https://github.com/NewLifeX) এবং [newlifex.com](https://newlifex.com)।
+> ব্যাজগুলি প্রতিটি প্রজেক্টের প্রধান প্যাকেজ দেখায়; থিম প্যাকেজ, এক্সটেনশন প্যাকেজ ও স্যাটেলাইট প্যাকেজ সংশ্লিষ্ট NuGet পৃষ্ঠায় দেখুন। তালিকায় না থাকা 30টিরও বেশি প্যাকেজ (FTP, Office এক্সটেনশন, বিভিন্ন প্রোটোকল ড্রাইভার ইত্যাদি) দেখুন [NewLifeX সংগঠন](https://github.com/NewLifeX) এবং [newlifex.com](https://newlifex.com)।
 
 ## নিউলাইফ ডেভেলপমেন্ট টিম
 
 <img src="https://newlifex.com/logo.png" width="48" align="right" alt="NewLife" />
 
-নিউলাইফ টিম 2002 সালে প্রতিষ্ঠিত; দুই দশকেরও বেশি সময় ধরে .NET ও IoT প্রযুক্তি ইকোসিস্টেমে নিবেদিত। টিম প্রায় একশত ওপেন-সোর্স প্রজেক্ট পরিচালনা করে (ইকোসিস্টেম ম্যাপে 34টি মূল প্রজেক্ট) এবং বিদ্যুৎ, লজিস্টিকস, চিকিৎসা, শিল্প নিয়ন্ত্রণ ও ইন্টারনেটসহ বিভিন্ন শিল্পে সফটওয়্যার-হার্ডওয়্যার সমন্বিত সমাধান প্রদান করে; আমাদের মূলমন্ত্র “শেখার কোনো ছোট-বড় নেই, যিনি জানেন তিনিই গুরু”।
+নিউলাইফ টিম 2002 সালে প্রতিষ্ঠিত; দুই দশকেরও বেশি সময় ধরে .NET ও IoT প্রযুক্তি ইকোসিস্টেমে নিবেদিত। টিম প্রায় একশত ওপেন-সোর্স প্রজেক্ট পরিচালনা করে (ইকোসিস্টেম ম্যাপে 44টি মূল প্রজেক্ট) এবং বিদ্যুৎ, লজিস্টিকস, চিকিৎসা, শিল্প নিয়ন্ত্রণ ও ইন্টারনেটসহ বিভিন্ন শিল্পে সফটওয়্যার-হার্ডওয়্যার সমন্বিত সমাধান প্রদান করে; আমাদের মূলমন্ত্র “শেখার কোনো ছোট-বড় নেই, যিনি জানেন তিনিই গুরু”।
 
 ওপেন-সোর্স কম্পোনেন্টগুলি NuGet-এ মোট <!--nuget-total:start-->6.48M<!--nuget-total:end--> বার ডাউনলোড হয়েছে (সমগ্র ইকোসিস্টেম, 2026-10 পর্যন্ত)।
 
