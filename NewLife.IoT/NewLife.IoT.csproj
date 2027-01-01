@@ -6,7 +6,7 @@
     <AssemblyTitle>IoT Standard Library</AssemblyTitle>
     <Description>IoT standard library that defines unified communication protocol contracts for IoT platforms and hardware drivers, without concrete protocol implementations.</Description>
     <Company>新生命开发团队</Company>
-    <Copyright>©2002-2026 新生命开发团队</Copyright>
+    <Copyright>©2002-2027 新生命开发团队</Copyright>
     <VersionPrefix>3.2</VersionPrefix>
     <VersionSuffix>$([System.DateTime]::Now.ToString(`yyyy.MMdd`))</VersionSuffix>
     <Version>$(VersionPrefix).$(VersionSuffix)</Version>

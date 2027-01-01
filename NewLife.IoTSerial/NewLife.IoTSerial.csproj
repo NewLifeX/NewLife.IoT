@@ -5,7 +5,7 @@
     <AssemblyTitle>IoT Generic Serial Driver</AssemblyTitle>
     <Description>Generic IoT serial port driver that lets multiple devices share one COM port, with a built-in serial transport.</Description>
     <Company>新生命开发团队</Company>
-    <Copyright>©2002-2026 新生命开发团队</Copyright>
+    <Copyright>©2002-2027 新生命开发团队</Copyright>
     <VersionPrefix>1.2</VersionPrefix>
     <VersionSuffix>$([System.DateTime]::Now.ToString(`yyyy.MMdd`))</VersionSuffix>
     <Version>$(VersionPrefix).$(VersionSuffix)</Version>
