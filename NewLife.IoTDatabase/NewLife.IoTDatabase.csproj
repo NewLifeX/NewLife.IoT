@@ -39,7 +39,7 @@
     <RepositoryUrl>https://github.com/NewLifeX/NewLife.IoT</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>IoT;Database;SQL;MySQL;SQLite;SqlServer;Oracle;PostgreSQL;DaMeng;XCode;DAL;IDriver;DriverBase;NativeAOT;Localization;Edge Computing;NewLife;物联网;数据库;达梦;边缘计算;AOT;多语言;新生命团队;$(AssemblyName)</PackageTags>
-    <PackageReleaseNotes>新增 net11.0 目标框架，继续覆盖 net45 至 net11.0；升级 NewLife.XCode 至 12.4.2026.1201，适配最新正式版数据访问层；升级 NewLife.Core 至 12.2.2027.101，本地化词表由源生成器自动注册；移除本地 ModuleInitializerAttribute 垫片，多目标框架编译更稳定；424 项单元测试全部通过</PackageReleaseNotes>
+    <PackageReleaseNotes>新增 net11.0 目标框架，继续覆盖 net45 至 net11.0；升级 NewLife.XCode 至 12.5.2027.101，适配最新正式版数据访问层；升级 NewLife.Core 至 12.2.2027.101，本地化词表由源生成器自动注册；移除本地 ModuleInitializerAttribute 垫片，多目标框架编译更稳定；424 项单元测试全部通过</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>

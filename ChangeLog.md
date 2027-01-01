@@ -8,7 +8,7 @@
 - **默认串口消息翻译**：NewLife.IoTSerial 的默认串口实现改用公开的 Localization.Translate，保持异常消息多语言翻译
 
 ### 依赖更新
-- **主运行库**：NewLife.Core 12.2.2027.101、NewLife.XCode 12.4.2026.1201、System.IO.Ports 11.0.1、Microsoft.SourceLink.GitHub 11.0.101
+- **主运行库**：NewLife.Core 12.2.2027.101、NewLife.XCode 12.5.2027.101、System.IO.Ports 11.0.1、Microsoft.SourceLink.GitHub 11.0.101
 - **测试与示例依赖升级**：Microsoft.Data.Sqlite 11.0.1、Microsoft.Extensions.DependencyInjection 11.0.1、Microsoft.NET.Test.Sdk 18.13.0、Moq 4.21.0、xunit.runner.visualstudio 4.0.2、OPCFoundation.NetStandard.Opc.Ua.Client 2.0.4、NewLife.Fuji 1.0.2022.416、NewLife.LoRa 1.1.2025.605、NewLife.Panasonic 1.0.2023.511、NewLife.Schneider 1.0.2026.1024、SmartA2 1.1.2024.218、SmartA4 1.0.2023.519
 - **待上游正式版**：示例工程引用的 NewLife.Fatek 1.0.2025.805-beta1542、NewLife.Keyence 1.0.2025.528-beta1321 在 NuGet 尚无正式版，待上游正式版发布后切换；两者仅用于示例工程，不进入发布包依赖，其余依赖均已核对为最新正式版
 
