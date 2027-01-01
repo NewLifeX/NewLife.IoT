@@ -6,7 +6,7 @@
     <Description>Generic IoT serial port driver that lets multiple devices share one COM port, with a built-in serial transport.</Description>
     <Company>新生命开发团队</Company>
     <Copyright>©2002-2027 新生命开发团队</Copyright>
-    <VersionPrefix>1.2</VersionPrefix>
+    <VersionPrefix>1.3</VersionPrefix>
     <VersionSuffix>$([System.DateTime]::Now.ToString(`yyyy.MMdd`))</VersionSuffix>
     <Version>$(VersionPrefix).$(VersionSuffix)</Version>
     <FileVersion>$(Version)</FileVersion>
@@ -39,7 +39,7 @@
     <RepositoryUrl>https://github.com/NewLifeX/NewLife.IoT</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>IoT;Serial;COM Port;RS232;RS485;SerialTransport;IDriver;DriverBase;ITransport;NativeAOT;Localization;Edge Computing;Industrial Automation;NewLife;物联网;串口;边缘计算;工业自动化;AOT;多语言;新生命团队;$(AssemblyName)</PackageTags>
-    <PackageReleaseNotes>NativeAOT compatibility with automatic serial-port factory registration; 31-language localization for driver metadata, parameters and logs; instance-prefixed logging; dependency upgraded to NewLife.Core 12.0.2026.1024.  NativeAOT 兼容并自动注册串口工厂；31 种语言本地化覆盖驱动元数据、参数与日志；实例前缀日志；依赖升级到 NewLife.Core 12.0.2026.1024。</PackageReleaseNotes>
+    <PackageReleaseNotes>新增 net11.0 目标框架，继续覆盖 net45 至 net11.0；升级 System.IO.Ports 至 11.0.1，串口传输层在全部目标框架上保持兼容；升级 NewLife.Core 至 12.2.2027.101，默认串口异常消息改用公开的 Localization.Translate；移除本地 ModuleInitializerAttribute 垫片，多目标框架编译更稳定；424 项单元测试与包消费验证通过</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>

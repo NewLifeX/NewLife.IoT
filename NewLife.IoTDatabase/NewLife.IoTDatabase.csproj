@@ -6,7 +6,7 @@
     <Description>Generic IoT database driver that maps SQL query results to IoT data points through the XCode data access layer, supporting multiple databases.</Description>
     <Company>新生命开发团队</Company>
     <Copyright>©2002-2027 新生命开发团队</Copyright>
-    <VersionPrefix>1.2</VersionPrefix>
+    <VersionPrefix>1.3</VersionPrefix>
     <VersionSuffix>$([System.DateTime]::Now.ToString(`yyyy.MMdd`))</VersionSuffix>
     <Version>$(VersionPrefix).$(VersionSuffix)</Version>
     <FileVersion>$(Version)</FileVersion>
@@ -39,7 +39,7 @@
     <RepositoryUrl>https://github.com/NewLifeX/NewLife.IoT</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>IoT;Database;SQL;MySQL;SQLite;SqlServer;Oracle;PostgreSQL;DaMeng;XCode;DAL;IDriver;DriverBase;NativeAOT;Localization;Edge Computing;NewLife;物联网;数据库;达梦;边缘计算;AOT;多语言;新生命团队;$(AssemblyName)</PackageTags>
-    <PackageReleaseNotes>NativeAOT compatibility and JSON source-generation models; 31-language localization for driver metadata, parameters and logs; instance-prefixed logging; NewLife.XCode dependency upgraded to 12.2.2026.1021-beta0423.  NativeAOT 兼容与 JSON 源生成模型；31 种语言本地化覆盖驱动元数据、参数与日志；实例前缀日志；NewLife.XCode 依赖升级到 12.2.2026.1021-beta0423。</PackageReleaseNotes>
+    <PackageReleaseNotes>新增 net11.0 目标框架，继续覆盖 net45 至 net11.0；升级 NewLife.XCode 至 12.4.2026.1201，适配最新正式版数据访问层；升级 NewLife.Core 至 12.2.2027.101，本地化词表由源生成器自动注册；移除本地 ModuleInitializerAttribute 垫片，多目标框架编译更稳定；424 项单元测试全部通过</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>

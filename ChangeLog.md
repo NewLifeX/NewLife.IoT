@@ -1,5 +1,31 @@
 # NewLife.IoT 变更日志
 
+## v3.3.2027.0101 (2027-01-01)
+
+### 目标框架与兼容性
+- **新增 net11.0 目标**：四个可发布工程同步新增 net11.0，目标框架覆盖 net45 至 net11.0，保持 API 与 NativeAOT 兼容一致
+- **NewLife.Core 12.2 适配**：升级至 12.2.2027.101，本地化词表注册与 L 快捷入口改由 Core 源生成器按程序集注入，移除本地 ModuleInitializerAttribute 垫片，解决多目标构建中的类型重复定义
+- **默认串口消息翻译**：NewLife.IoTSerial 的默认串口实现改用公开的 Localization.Translate，保持异常消息多语言翻译
+
+### 依赖更新
+- **主运行库**：NewLife.Core 12.2.2027.101、NewLife.XCode 12.4.2026.1201、System.IO.Ports 11.0.1、Microsoft.SourceLink.GitHub 11.0.101
+- **测试与示例依赖升级**：Microsoft.Data.Sqlite 11.0.1、Microsoft.Extensions.DependencyInjection 11.0.1、Microsoft.NET.Test.Sdk 18.13.0、Moq 4.21.0、xunit.runner.visualstudio 4.0.2、OPCFoundation.NetStandard.Opc.Ua.Client 2.0.4、NewLife.Fuji 1.0.2022.416、NewLife.LoRa 1.1.2025.605、NewLife.Panasonic 1.0.2023.511、NewLife.Schneider 1.0.2026.1024、SmartA2 1.1.2024.218、SmartA4 1.0.2023.519
+- **待上游正式版**：示例工程引用的 NewLife.Fatek 1.0.2025.805-beta1542、NewLife.Keyence 1.0.2025.528-beta1321 在 NuGet 尚无正式版，待上游正式版发布后切换；两者仅用于示例工程，不进入发布包依赖，其余依赖均已核对为最新正式版
+
+### 测试与质量
+- **跨平台 SQLite 测试**：测试工程改用 Microsoft.Data.Sqlite 11.0.1，修复 macOS 的 SQLite 用例失败；数据库驱动测试关闭 SQLite 连接池以便清理临时库
+- **全量回归**：424 项单元测试、AotSmoke JIT 基线、包消费验证与本地化词表校验全部通过
+
+### 发布流程
+- **GitHub Actions 升级**：工作流 Action 升级到最新主版本，消除 Node.js 20 弃用告警
+- **Trusted Publishing**：NuGet 发布改用 OIDC Trusted Publishing，保留 nugetKey 兜底
+
+### 文档与协作
+- **多语言 README**：扩充 README 语言集，同步生态版图、团队介绍与 NuGet 包说明
+- **架构文档**：同步本地化由 Core 源生成器按程序集注入的实现说明
+
+---
+
 ## v3.2.2026.1024 (2026-10-24)
 
 ### NativeAOT 支持
