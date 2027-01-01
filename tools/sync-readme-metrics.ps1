@@ -30,7 +30,7 @@ foreach ($file in Get-ChildItem -Path $root -File | Where-Object { $_.Name -like
     $lines = $new -split "`n"
     for ($i = 0; $i -lt $lines.Count; $i++) {
         $line = $lines[$i]
-        if ($line -match 'NativeAOT' -and $line -notmatch 'badge\.svg|img\.shields\.io') {
+        if ($line -match 'NativeAOT' -and $line -notmatch 'badge\.svg|img\.shields\.io' -and $line -notmatch '^\s*\|') {
             $rx = [regex]'(NativeAOT[^\r\n]*?)\d+'
             if ($rx.IsMatch($line)) {
                 $evaluator = [System.Text.RegularExpressions.MatchEvaluator] { param($m) $m.Groups[1].Value + $metrics.aot }
