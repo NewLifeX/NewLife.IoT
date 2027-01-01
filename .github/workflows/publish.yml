@@ -46,7 +46,12 @@ jobs:
       # tag 版本必须与主包 VersionPrefix 一致，避免 tag 与包版本错位
       if: startsWith(github.ref, 'refs/tags/')
       run: |
-        expected="NewLife.IoT.${VERSION}.nupkg"
+        # NuGet 会规范化版本号中的前导零（如 2027.0101 → 2027.101），按实际包名校验
+        version="$VERSION"
+        if [[ "$VERSION" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
+          version="$((10#${BASH_REMATCH[1]})).$((10#${BASH_REMATCH[2]})).$((10#${BASH_REMATCH[3]})).$((10#${BASH_REMATCH[4]}))"
+        fi
+        expected="NewLife.IoT.${version}.nupkg"
         if [ ! -f "out/$expected" ]; then
           echo "包版本与 tag 不一致：期望 out/$expected"
           ls -l out
